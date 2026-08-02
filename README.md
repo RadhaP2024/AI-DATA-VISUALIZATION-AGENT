@@ -1,5 +1,6 @@
+<div align="center">
 📊 AI Data Visualization Agent
-
+  
 🤖 Ask questions. 📈 Generate insights. ⚡ Visualize data with AI.
 
 <img src="https://img.shields.io/badge/Python-3.13-3776AB?style=for-the-badge&logo=python&logoColor=white">
