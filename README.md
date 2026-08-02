@@ -1,5 +1,3 @@
-<div align="center">
-
 📊 AI Data Visualization Agent
 
 🤖 Ask questions. 📈 Generate insights. ⚡ Visualize data with AI.
