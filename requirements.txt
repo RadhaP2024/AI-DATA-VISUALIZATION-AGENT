@@ -1,0 +1,6 @@
+google-generativeai
+Pillow
+Plotly
+streamlit
+pandas
+matplotlib
