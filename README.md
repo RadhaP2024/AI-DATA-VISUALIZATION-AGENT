@@ -30,6 +30,10 @@ Create a correlation heatmap
 
 Google Gemini understands the request, generates Python analysis code, executes it on the uploaded dataset, and displays the results using an interactive Streamlit interface.
 
+🪄 DEPLOYED APP 
+
+https://ai-data-visualization-agent-master.streamlit.app/
+
 ✨ Features
 
 Feature
