@@ -1,6 +1,5 @@
-google-generativeai
-Pillow
-Plotly
 streamlit
 pandas
 matplotlib
+plotly
+google-genai
